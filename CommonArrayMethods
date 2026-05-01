@@ -1,0 +1,21 @@
+let drinks = ["latte", "tea", "cappuccino"];
+let pastries = ["croissant", "muffin", "bagel"];
+console.log("Number of drinks:", drinks.length);
+console.log("Number of pastries:", pastries.length);
+console.log("First drink:", drinks[0], "| Last pastry:", pastries[pastries.length - 1]);
+console.log("Second drink:", drinks[1], "| First pastry:", pastries[0]);
+console.log("Third drink:", drinks[2], "| Second pastry:", pastries[1]);
+let drinkIndex = 2;
+let pastryIndex = 1;
+console.log("Dynamic drink:", drinks[drinkIndex]);
+console.log("Dynamic pastry:", pastries[pastryIndex]);
+console.log("All drink orders:");
+for (let i = 0; i < drinks.length; i++) {
+  console.log(drinks[i]);
+}
+drinks.push("espresso");
+console.log("Updated number of drinks:", drinks.length);
+let newDrinkIndex = drinks.length - 1;
+let anotherDrinkIndex = 0;
+console.log("Newest drink:", drinks[newDrinkIndex]);
+console.log("First drink:", drinks[anotherDrinkIndex]);
